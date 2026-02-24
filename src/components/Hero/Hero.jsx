@@ -9,11 +9,10 @@ export default function Hero() {
                 <h2 className={styles.title}>
                     Descubra seu <br />
                     <span className={styles.whiteText}>próximo </span>
-                    <span className={styles.grayText}>capítulo.</span>
+                    <span className={styles.grayText}>Filme.</span>
                 </h2>
                 <p>
-                    Mergulhe em histórias que transformam. Explore nossa seleção premium
-                    de obras clássicas e contemporâneas.
+                    Catálogo de filmes exclusivos. Sempre Haverá um destaque para sua semana.
                 </p>
                 <div className={styles.buttons}>
                     <a href="#catalogo" className={styles.primaryBtn}>

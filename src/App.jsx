@@ -5,6 +5,7 @@ import Catalog from "./components/Catalog/Catalog.jsx";
 import Footer from "./components/Footer/Footer.jsx";
 import "./app.css";
 export default function App() {
+
     return (
         <>
             <Header />

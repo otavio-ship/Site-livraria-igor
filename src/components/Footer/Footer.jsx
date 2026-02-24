@@ -5,7 +5,7 @@ export default function Footer() {
     return (
         <footer className={styles.footer}>
             <div className={styles.left}>
-                <h1>BOOK PLUS</h1>
+                <h1>CINEPLUS</h1>
                 <p>
                     Seu portal digital de catálogo, com uma seleção
                     <br/>

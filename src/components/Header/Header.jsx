@@ -5,7 +5,7 @@ export default function Header() {
     return (
         <header className={styles.header}>
             <div className={styles.logoSection}>
-                <h1>BOOK PLUS</h1>
+                <h1>CINEPLUS</h1>
             </div>
             <input
                 type="text"
