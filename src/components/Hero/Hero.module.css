@@ -1,0 +1,88 @@
+.hero {
+    position: relative;
+    background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCfmiFAGbUFa0lTX5XasEEjKiwcVkFbXwoEzo8yCgHVgq5hSkEWsYsWYOg8XwwZG72fhd7h5b0P1i7pYf9ph9jcJtRuconesMJPn1GnHSu902LHK6AQr8xb4F53ylLXhqFiXedW-nVmENvmAhiDX_Rwr_BBDIwZalBQRqo5rr0zUZ4UxTKCejP__dfAxIbSNd5NN7vExip_mU0Wz4cn8zDRHWV7LfSXJXjVWl721PPNvh1jpRMdZPY5fgIBc5IV36Tjipxv60FkQVUv');  /* ajuste o caminho da imagem */
+    background-size: cover;
+    background-position: center;
+    height: 400px; /* ajuste a altura conforme necessidade */
+    color: white;
+    padding: 3em 2em;
+    display: flex;
+    align-items: center;
+    z-index: 0;
+}
+
+.imageOverlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45); /* sombra escura para contraste */
+    z-index: 1;
+}
+
+.content {
+    position: relative;
+    z-index: 2;
+    max-width: 500px; /* limita a largura do texto */
+}
+
+.badge {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    background-color: rgba(255, 255, 255, 0.2);
+    padding: 0.3rem 0.8rem;
+    border-radius: 12px;
+    display: inline-block;
+    margin-bottom: 1rem;
+    color: white;
+}
+
+.title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 1rem;
+}
+
+.whiteText {
+    color: white;
+}
+
+.grayText {
+    color: #bbb;
+}
+
+p {
+    font-size: 1rem;
+    line-height: 1.5;
+    margin-bottom: 2rem;
+}
+
+.buttons a {
+    font-weight: 700;
+    text-decoration: none;
+    padding: 0.75rem 1.6rem;
+    border-radius: 30px;
+    letter-spacing: 0.05em;
+    margin-right: 1rem;
+    display: inline-block;
+    transition: background-color 0.3s ease;
+}
+
+.primaryBtn {
+    background-color: white;
+    color: #001f3f; /* azul escuro */
+}
+
+.primaryBtn:hover {
+    background-color: #ddd;
+}
+
+.secondaryBtn {
+    border: 2px solid white;
+    color: white;
+}
+
+.secondaryBtn:hover {
+    background-color: white;
+    color: #001f3f;
+}

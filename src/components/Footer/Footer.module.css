@@ -1,0 +1,73 @@
+.footer {
+    background: #f9fafb;
+    display: flex;
+    justify-content: space-between;
+    padding: 64px 32px;
+    max-width: 2000px;
+    margin: 0 auto;
+    gap: 48px;
+    color: #6b7280;
+    font-size: 14px;
+    flex-wrap: wrap;
+}
+
+.left {
+    max-width: 320px;
+}
+
+.left h1 {
+    font-weight: 900;
+    font-size: 1.5rem;
+    color: #001f3f;
+    margin-bottom: 24px;
+}
+
+.left p {
+    line-height: 1.4;
+    margin-bottom: 16px;
+}
+
+.socials {
+    display: flex;
+    gap: 16px;
+}
+
+.socialLink {
+    font-size: 20px;
+    color: #6b7280;
+    transition: color 0.3s ease;
+}
+
+.socialLink:hover {
+    color: #001f3f;
+}
+
+.linksSection {
+    display: flex;
+    gap: 48px;
+    flex-wrap: wrap;
+}
+
+.linksSection div {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.linksSection h3 {
+    color: #001f3f;
+    font-weight: 700;
+    font-size: 1rem;
+    margin-bottom: 12px;
+}
+
+.linksSection a {
+    text-decoration: none;
+    color: inherit;
+    font-weight: 600;
+    font-size: 13px;
+}
+
+.linksSection a:hover {
+    color: #001f3f;
+}

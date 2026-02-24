@@ -1,0 +1,58 @@
+.catalog {
+    padding: 40px 32px;
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.header h2 {
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: #001f3f;
+    margin: 0;
+}
+
+.sortSelect {
+    border-radius: 9999px;
+    border: 1px solid #d1d5db;
+    padding: 6px 20px;
+    font-weight: 700;
+    font-size: 11px;
+    color: #6b7280;
+    cursor: pointer;
+    background: white;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 32px;
+    margin-bottom: 48px;
+}
+
+.ctaWrapper {
+    text-align: center;
+}
+
+.ctaBtn {
+    padding: 12px 48px;
+    border-radius: 9999px;
+    border: 1px solid #001f3f;
+    background: transparent;
+    color: #001f3f;
+    font-weight: 700;
+    font-size: 13px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.ctaBtn:hover {
+    background: #001f3f;
+    color: white;
+}
